@@ -1,4 +1,4 @@
-# alt tab mouse guard
+# War Thunder alt tab mouse guard
 
 A Windows tray utility for players whose cursor jumps when they Alt+Tab back into War Thunder. It remembers the last cursor position before the game gains focus and briefly holds the pointer there.
 
