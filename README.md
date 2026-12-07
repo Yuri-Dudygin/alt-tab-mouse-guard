@@ -2,6 +2,12 @@
 
 A Windows tray utility for players whose cursor jumps when they Alt+Tab back into War Thunder. It remembers the last cursor position before the game gains focus and briefly holds the pointer there.
 
+## VirusTotal detections
+
+Several antivirus engines on VirusTotal flagged the v1.0.0 executable. These detections appear to be false positives, though the cause is unconfirmed. [VirusTotal report for v1.0.0](https://www.virustotal.com/gui/file/d8e2416b0feff96d4d5c885cb554c4fd4f3cc292e9ee82be1b1a8a1d69a41555/detection)
+
+For your own safety, download the source for this release and review `src/alt tab mouse guard.cs` and `build.cmd` with an AI assistant. Ask what mouse data the app reads and whether it saves or sends that data. Check the explanation against the code, then compile your own executable from the files you reviewed. [Download v1.0.0 source (ZIP)](https://github.com/Yuri-Dudygin/alt-tab-mouse-guard/archive/refs/tags/v1.0.0.zip) · [Build from source](#build-from-source)
+
 ## Run
 
 1. Open **Releases** on the repository page and download the Windows executable under **Assets**.
